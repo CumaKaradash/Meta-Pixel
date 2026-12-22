@@ -533,5 +533,6 @@ echo json_encode($result);
 - EU GDPR: Configure data processing location
 - Meta provides options for data retention and deletion
 
----
+## License
 
+[MIT](LICENSE)
